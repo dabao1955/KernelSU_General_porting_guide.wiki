@@ -1,8 +1,8 @@
 # 集成KernelSU
 
-**注:本页面可能有滞后性。如果有的话，请参考[官方页面](https://kernelsu.org/zh_CN/guide/how-to-integrate-for-non-gki.html)并发起issue要求作者进行整改**
+注:本页面可能有滞后性。如果有的话，请参考[官方页面](https://kernelsu.org/zh_CN/guide/how-to-integrate-for-non-gki.html)并发起issue要求作者进行整改
 
-KernelSU 可以被集成到非 GKI 内核中，现在它最低支持到内核 4.14 版本；理论上也可以支持更低的版本。
+**KernelSU 可以被集成到非 GKI 内核中，现在它最低支持到内核 4.14 版本；理论上也可以支持更低的版本。**
 
 ### 通过kprobes集成
 KernelSU 使用 kprobe 机制来做内核的相关 hook，如果 kprobe 可以在你编译的内核中正常运行，那么推荐用这个方法来集成。
