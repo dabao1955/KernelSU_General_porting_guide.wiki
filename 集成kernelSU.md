@@ -67,7 +67,7 @@ index 05036d819197..965b84d486b8 100644
 
 参考
 ```bash
-@@ -1890,11 +1890,14 @@ static int __ddiff --git a/fs/exec.c b/fs/exec.c
+diff --git a/fs/exec.c b/fs/exec.c
 index ac59664eaecf..bdd585e1d2cc 100644
 --- a/fs/exec.c
 +++ b/fs/exec.c
