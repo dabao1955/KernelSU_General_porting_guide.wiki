@@ -171,7 +171,7 @@ index 068fdbcc9e26..5348b7bb9db2 100644
 ```
 对于早于 4.17 的内核，如果没有 do_faccessat，可以直接找到 faccessat 系统调用的定义然后修改：
 ```bash
-@@ -355,6 +355,9 @@ SYSCdiff --git a/fs/open.c b/fs/open.c
+diff --git a/fs/open.c b/fs/open.c
 index 2ff887661237..e758d7db7663 100644
 --- a/fs/open.c
 +++ b/fs/open.c
